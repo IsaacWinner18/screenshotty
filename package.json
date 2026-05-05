@@ -1,0 +1,48 @@
+{
+  "name": "screenshotty",
+  "version": "1.0.0",
+  "description": "Screenshot API: Capture webpage screenshots with Puppeteer and upload to Cloudinary",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "jest",
+    "dev": "nodemon",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "eslint . --ext .ts",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [
+    "screenshot",
+    "puppeteer",
+    "cloudinary",
+    "api",
+    "typescript"
+  ],
+  "author": "Your Name <cb.isaacwinner@gmail.com> (update this)",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/IsaacWinner18/screenshotty.git"
+  },
+  "dependencies": {
+    "cloudinary": "^2.10.0",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.1",
+    "puppeteer": "^24.42.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/jest": "^29.5.14",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^25.5.2",
+    "@types/supertest": "^7.2.0",
+    "eslint": "^9.22.0",
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0",
+    "ts-jest": "^29.3.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
