@@ -12,7 +12,7 @@ cloudinary.config({
 
 router.post("/api/screenshot", async (req: any, res: any) => {
   const { url, slug } = req.body;
-
+console.log("this is the lug and url", url, slug)
   if (!url || !slug) {
     return res.status(400).json({ error: "Missing url or slug" });
   }
